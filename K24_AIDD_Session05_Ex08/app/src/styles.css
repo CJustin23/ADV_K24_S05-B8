@@ -218,10 +218,34 @@ select {
   color: var(--muted);
 }
 
+.rooms-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
 .rooms-subtitle {
-  margin: 0 0 16px;
+  margin: 0;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.rooms-date-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.rooms-date-filter input {
+  width: auto;
+  margin-top: 0;
+  background: #ffffff;
 }
 
 .room-grid {
@@ -246,9 +270,35 @@ select {
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
+.room-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
 .room-name {
-  margin: 0 0 6px;
+  margin: 0;
   font-size: 1.05rem;
+}
+
+.room-booking-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f1f5f9;
+  color: var(--muted);
+}
+
+.room-booking-badge.has-bookings {
+  background: #fdecec;
+  color: var(--primary);
 }
 
 .room-capacity {
